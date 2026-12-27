@@ -1,0 +1,33 @@
+{
+ "n": 4908,
+ "name": "Residential Lighting Guide",
+ "function": "Interactive residential lighting guide with educational guidance, myths and truths and FAQs",
+ "palette": "#90e0a8",
+ "layout": "shelf",
+ "port": 49080,
+ "defaults": [
+  14.0,
+  3.5,
+  1.0,
+  7.0
+ ],
+ "result": [
+  10.5,
+  1.5,
+  10.5,
+  25.0
+ ],
+ "inputs": [
+  "Topics to learn (lighting points)",
+  "Topics already covered",
+  "Topics per week",
+  "Weeks of study"
+ ],
+ "outputs": [
+  "Topics left",
+  "Needed per week",
+  "Projected covered",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M44 24 h32 l10 30 H34 Z M60 54 v22 M42 100 h36 M60 76 v24\" fill=\"none\" stroke=\"#90e0a8\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M26 40 l-8-6 M94 40 l8-6\" stroke=\"#90e0a8\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>"
+}
